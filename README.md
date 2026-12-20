@@ -132,6 +132,8 @@ npm run blog:db-guard-audit    # database guardrail checks
 
 ## Engineering notes
 
+- See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for system boundaries, Edge
+  Functions, MCP syndication, security controls, and the deployment model.
 - Publishing rules and content constraints live in
   [`BLOG_AUTOMATION_POLICY.md`](BLOG_AUTOMATION_POLICY.md) and
   [`BLOG_SEO_CONTRACT.md`](BLOG_SEO_CONTRACT.md).
