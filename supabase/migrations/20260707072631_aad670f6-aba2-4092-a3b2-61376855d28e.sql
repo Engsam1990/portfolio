@@ -1,0 +1,1 @@
+UPDATE public.blog_posts SET published = true, published_at = COALESCE(published_at, now()) WHERE published = false;

@@ -1,0 +1,11 @@
+project_id = "vuzmvxizbntfvmfcojff"
+
+[functions.generate-blog-post]
+verify_jwt = false
+
+[functions.create-booking]
+verify_jwt = false
+
+[functions.mcp]
+verify_jwt = false
+

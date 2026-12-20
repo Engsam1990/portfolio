@@ -1,0 +1,19 @@
+# Samuel Muthui — Full-Stack Web Developer
+
+> Portfolio of Samuel Mwaniki Muthui, a Nairobi-based full-stack web developer building React, Node.js, and PHP web apps, mobile apps, and hosted platforms for clients worldwide.
+
+## Pages
+
+- [Home](/): Overview, projects, skills, and contact information.
+- [Services](/services): Web development, design, mobile, cloud, database, API, and hosting services.
+- [Blog](/blog): Articles on web development, APIs, databases, cloud, and product engineering.
+
+## Case studies
+
+- [OriginHomes Property Platform](/case-study/originhomes): Real-estate marketplace with search, listings, and SEO.
+- [TrueHearted Platform](/case-study/truehearted): Community platform with payments and messaging.
+
+## Optional
+
+- [Privacy Policy](/privacy-policy): How personal data from the contact form is handled.
+- [Terms of Service](/terms-of-service): Terms for using the site and engaging services.
