@@ -14,6 +14,8 @@ scripts for SEO, content quality, and database guardrails.
 - **GitHub:** https://github.com/Engsam1990
 - **LinkedIn:** https://www.linkedin.com/in/samkeguru
 
+![Samuel Muthui portfolio homepage](docs/preview.png)
+
 ## Highlights
 
 - **Portfolio and case studies** — experience, skills, services, selected
